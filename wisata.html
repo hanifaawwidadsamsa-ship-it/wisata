@@ -1,0 +1,486 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pesona Wisata Sumatera Utara</title>
+<!-- Bootstrap 5 CSS CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap Icons CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<style>
+<div class="bg-success text-white">
+<h2 class="text-success">
+<button class="btn btn-warning text-white">
+Pesan Tiket
+</button>
+<button class="btn btn-warning text-white">
+Pesan Tiket
+</button>        
+html { scroll-behavior: smooth; }
+<body class="pt-5">
+<button class="btn btn-warning text-white">
+Pesan Tiket
+</button>
+<img src="gambar.jpg" class="img-fluid rounded shadow">    </style>
+</head>
+<body class="bg-light">
+
+<!-- 1. Navbar (Komponen 1) & 2. Badge (Komponen 2) -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-sumut fixed-top shadow-sm">
+<div class="container">
+<a class="navbar-brand d-flex align-items-center fw-bold" href="#beranda">
+<i class="bi bi-compass-fill me-2 fs-3 text-warning"></i>
+<span>Horas <span class="badge bg-warning text-dark fs-6 ms-1">SUMUT 2026</span></span>
+</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto fw-medium">
+<li class="nav-item"><a class="nav-link active" href="#beranda">Beranda</a></li>
+<li class="nav-item"><a class="nav-link" href="#destinasi">Destinasi</a></li>
+<li class="nav-item"><a class="nav-link" href="#paket">Paket Wisata</a></li>
+<li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+<li class="nav-item"><a class="nav-link" href="#testimoni">Testimoni</a></li>
+</ul>
+<a href="#pesan" class="btn btn-sumut ms-lg-3 px-4 rounded-pill shadow-sm fw-bold">Pesan Tiket</a>
+</div>
+</div>
+</nav>
+
+<!-- 3. Carousel (Komponen 3) -->
+<section id="beranda" class="carousel slide carousel-fade" data-bs-ride="carousel">
+<div class="carousel-indicators">
+<button type="button" data-bs-target="#beranda" data-bs-slide-to="0" class="active"></button>
+<button type="button" data-bs-target="#beranda" data-bs-slide-to="1"></button>
+</div>
+<div class="carousel-inner">
+<div class="carousel-item active" style="background: linear-gradient(rgba(0,77,64,0.7), rgba(0,0,0,0.5)), 
+url('danau.jpg') center/cover; height: 600px;">
+<div class="carousel-caption d-flex flex-column justify-content-center h-100 text-start">
+<h1 class="display-3 fw-bold">Jelajahi Keindahan Danau Toba & Sekitarnya</h1>
+<p class="lead col-lg-8">Temukan pesona magis kebudayaan Batak, danau vulkanik terbesar di dunia, dan keasrian alam pulau Samosir yang memikat hati.</p>
+<div>
+<a href="#destinasi" class="btn btn-sumut btn-lg me-2 fw-bold">Mulai Eksplorasi</a>
+<a href="#paket" class="btn btn-outline-light btn-lg">Lihat Paket Wisata</a>
+</div>
+</div>
+</div>
+<div class="carousel-item" style="background: linear-gradient(rgba(0,77,64,0.7), rgba(0,0,0,0.5)), 
+url('Bukit Lawang.webp') center/cover; height: 600px;">
+<div class="carousel-caption d-flex flex-column justify-content-center h-100 text-start">
+<h1 class="display-3 fw-bold">Petualangan Liar di Bukit Lawang</h1>
+<p class="lead col-lg-8">Rasakan sensasi trekking di hutan hujan tropis Gunung Leuser dan berinteraksi langsung dengan Orangutan Sumatra yang langka.</p>
+<div>
+<a href="#pesan" class="btn btn-warning text-dark btn-lg fw-bold">Booking Trip Sekarang</a>
+</div>
+</div>
+</div>
+</div>
+<button class="carousel-control-prev" type="button" data-bs-target="#beranda" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#beranda" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+</section>
+
+<!-- 4. Grid System & Destinasi Wisata + 5. Card (Komponen 4) -->
+<section id="destinasi" class="container my-5 py-4">
+<div class="text-center mb-5">
+<span class="text-uppercase fw-bold text-warning tracking-wider">Pilihan Terbaik</span>
+<h2 class="fw-bold text-sumut">Destinasi Wisata Unggulan</h2>
+<hr class="mx-auto bg-warning" style="width: 60px; height: 3px;">
+</div>
+        
+<div class="row g-4">
+<div class="col-md-4">
+<div class="card h-100 border-0 shadow-sm overflow-hidden">
+<img src="danau toba.webp" class="card-img-top" alt="Danau Toba" style="height: 220px; object-fit: cover;">
+<div class="card-body">
+<h5 class="fw-bold text-sumut">Danau Toba & Pulau Samosir</h5>
+<p class="card-text text-muted small">Sebuah keajaiban geologis vulkanik raksasa yang menawarkan pemandangan perbukitan hijau memukau dan warisan tradisi budaya luhur suku Batak Toba.</p>
+</div>
+<div class="card-footer bg-white border-0 pt-0 pb-3">
+<button class="btn btn-outline-primary btn-sm w-100 fw-bold" data-bs-toggle="collapse" data-bs-target="#detailToba">Lihat Detail Destinasi</button>
+</div>
+</div>
+</div>
+            
+<div class="col-md-4">
+<div class="card h-100 border-0 shadow-sm overflow-hidden">
+<img src="taman.jpeg" class="card-img-top" alt="Bukit Lawang" style="height: 220px; object-fit: cover;">
+<div class="card-body">
+<h5 class="fw-bold text-sumut">Taman Nasional Bukit Lawang</h5>
+<p class="card-text text-muted small">Pusat konservasi Orangutan Sumatra di dalam naungan rimbunnya ekosistem hutan hujan tropis murni Gunung Leuser. Sempurna untuk pecinta petualangan luar ruangan.</p>
+</div>
+<div class="card-footer bg-white border-0 pt-0 pb-3">
+<button class="btn btn-outline-primary btn-sm w-100 fw-bold" data-bs-toggle="collapse" data-bs-target="#detailLawang">Lihat Detail Destinasi</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card h-100 border-0 shadow-sm overflow-hidden">
+<img src="Bukit Gundaling.jpg">
+<div class="card-body">
+<h5 class="fw-bold text-sumut">Bukit Gundaling</h5>
+<p class="card-text text-muted small">Bukit Gundaling adalah salah satu destinasi wisata legendaris di Berastagi, Kabupaten Karo, Sumatera Utara, yang terkenal dengan panorama indah Gunung Sinabung dan Gunung Sibayak.</p>
+</div>
+<div class="card-footer bg-white border-0 pt-0 pb-3">
+<button class="btn btn-outline-primary btn-sm w-100 fw-bold" data-bs-toggle="collapse" data-bs-target="#detailBerastagi">Lihat Detail Destinasi</button>
+</div>
+</div>
+</div>
+</div>
+
+<!-- 6. Collapse (Komponen 5) - Fitur Detail Destinasi -->
+<div class="mt-4">
+<div class="collapse" id="detailToba" data-bs-parent="#destinasi">
+
+<!-- 7. Alert (Komponen 6) -->
+<div class="alert alert-success border-0 shadow-sm p-4">
+<h4 class="fw-bold text-success"><i class="bi bi-geo-alt-fill me-2"></i>Detail Eksplorasi: Danau Toba</h4>
+<p class="mb-2"><strong>Aktivitas Populer:</strong> Bersepeda keliling Desa Tomok, berenang di perairan jernih Parapat, serta mengunjungi pertunjukan boneka Sigale-gale.</p>
+<p class="small text-muted mb-0">💡 *Tips Perjalanan: Waktu terbaik berkunjung adalah antara bulan Mei hingga September saat cuaca cenderung cerah.*</p>
+</div>
+</div>
+<div class="collapse" id="detailLawang" data-bs-parent="#destinasi">
+<div class="alert alert-success border-0 shadow-sm p-4">
+<h4 class="fw-bold text-success"><i class="bi bi-geo-alt-fill me-2"></i>Detail Eksplorasi: Bukit Lawang</h4>
+<p class="mb-0"><strong>Aktivitas Populer:</strong> Jungle trekking terpandu oleh ranger berlisensi, river tubing menyusuri arus deras Sungai Bahorok, dan pengamatan satwa endemik liar.</p>
+</div>
+</div>
+<div class="collapse" id="detailBerastagi" data-bs-parent="#destinasi">
+<div class="alert alert-success border-0 shadow-sm p-4">
+<h4 class="fw-bold text-success"><i class="bi bi-geo-alt-fill me-2"></i>Detail Eksplorasi: Berastagi</h4>
+<p class="mb-0"><strong>Aktivitas Populer:</strong> Mendaki puncak kawah aktif Gunung Sibayak, bersantai di Pemandian Air Panas Lau Sidebuk-debuk, serta berbelanja suvenir khas lokal.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 8. List Group (Komponen 7) & 9. Progress (Komponen 8) & Paket Wisata -->
+<section id="paket" class="bg-white py-5 shadow-sm">
+<div class="container">
+<div class="text-center mb-5">
+<h2 class="fw-bold text-sumut">Paket Wisata Terlaris</h2>
+<p class="text-muted">Pilih paket liburan tanpa ribet dengan harga penawaran terbaik</p>
+</div>
+
+<div class="row g-4 align-items-center">
+<div class="col-lg-6">
+<!-- List Group -->
+<div class="list-group shadow-sm">
+<div class="list-group-item list-group-item-action d-flex justify-content-between align-items-center p-3 active bg-sumut border-0">
+<div>
+<h6 class="mb-1 fw-bold">Paket 3D2N Eksotika Toba Samosir</h6>
+<small>Termasuk Hotel Bintang 3, Kapal Feri, & Konsumsi Lengkap</small>
+</div>
+<!-- 10. Button Group (Komponen 9) -->
+<div class="btn-group btn-group-sm" role="group">
+<span class="badge bg-warning text-dark px-3 py-2 fs-6">Rp 1.850K</span>
+</div>
+ </div>
+<div class="list-group-item list-group-item-action d-flex justify-content-between align-items-center p-3">
+<div>
+<h6 class="mb-1 fw-bold text-sumut">Paket 2D1N Advanture Bukit Lawang</h6>
+<small class="text-muted">Termasuk Lisensi Tiket Masuk TNGL & Camping Gear</small>
+</div>
+<span class="badge bg-secondary px-3 py-2 fs-6">Rp 1.200K</span>
+</div>
+</div>
+</div>
+
+<div class="col-lg-6">
+<div class="card border-0 bg-light p-4 shadow-sm">
+<h5 class="fw-bold text-sumut mb-3 fs-6"><i class="bi bi-fire text-danger me-2"></i>Tingkat Ketersediaan Slot Promo Bulan Ini</h5>
+<div class="mb-3">
+<small class="text-muted d-block mb-1">Slot Promo Toba Samosir</small>
+<div class="progress" style="height: 20px;">
+<div class="progress-bar progress-bar-striped progress-bar-animated bg-danger fw-bold" role="progressbar" style="width: 85%">Sisa 15% Slot!</div>
+</div>
+</div>
+<div>
+<small class="text-muted d-block mb-1">Slot Promo Bukit Lawang</small>
+<div class="progress" style="height: 20px;">
+<div class="progress-bar progress-bar-striped progress-bar-animated bg-success fw-bold" role="progressbar" style="width: 40%">Aman (60% Tersedia)</div>
+</div>
+</div>
+</div>
+</div>
+</div>      
+</div>
+</section>
+
+<!-- 11. Navs & Tabs (Komponen 10) & Galeri -->
+<section id="galeri" class="container my-5 py-4">
+<div class="text-center mb-5">
+<h2 class="fw-bold text-sumut">Galeri Pesona Alam</h2>
+<p class="text-muted">Intip sekilas momen keindahan yang menanti kehadiran Anda</p>
+</div>
+
+<ul class="nav nav-tabs justify-content-center mb-4" id="galleryTab" role="tablist">
+<li class="nav-item">
+<button class="nav-link active fw-bold text-sumut" id="all-tab" data-bs-toggle="tab" data-bs-target="#all-pane" type="button" role="tab">Semua Foto</button>
+</li>
+<li class="nav-item">
+<button class="nav-link fw-bold text-sumut" id="culture-tab" data-bs-toggle="tab" data-bs-target="#culture-pane" type="button" role="tab">Budaya & Kuliner</button>
+</li>
+</ul>
+
+</section>
+
+<section id="galeri" class="py-5 bg-soft">
+<div class="container">
+<h2 class="text-center mb-5 fw-bold text-dark">
+Galeri Foto Keindahan Alam
+</h2>
+
+<div class="row g-3">
+
+<div class="col-12 col-md-4">
+<div class="card p-1 shadow-sm border-0 rounded-3 bg-white">
+<img src="danau toba.webp"
+class="foto-galeri card-img-top rounded-2"
+alt="Danau Toba">
+<small class="p-1 text-dark fw-semibold d-block">
+Danau Toba
+</small>
+</div>
+</div>
+
+<div class="col-12 col-md-4">
+<div class="card h-100 border-0 shadow-sm overflow-hidden">
+
+<img src="bukit lawang.jpg"
+class="foto-galeri card-img-top rounded-2"
+alt="Pemandian Bukit Lawang">
+<small class="p-1 text-dark fw-semibold d-block">
+Pemandian Bukit Lawang
+</small>
+</div>
+</div>
+
+<div class="col-12 col-md-4">
+<div class="card p-1 shadow-sm border-0 rounded-3 bg-white">
+<img src="pasar buah berastagi.jpg"
+class="foto-galeri card-img-top rounded-2"
+alt="Pasar Buah Berastagi">
+<small class="p-1 text-dark fw-semibold d-block">
+Pasar Buah Berastagi
+</small>
+</div>
+</div>
+
+<div class="col-12 col-md-4">
+
+<!-- 13. Tooltip Trigger (Komponen 11) -->
+<!-- Culture Pane -->
+<div class="tab-pane fade" id="culture-pane" role="tabpanel">
+<div class="row g-3 justify-content-center">
+<div class="col-6 col-md-4 text-center">
+<div class="p-4 bg-white rounded shadow-sm">
+<i class="bi bi-music-note-beamed text-warning display-4 mb-2"></i>
+<h6 class="fw-bold">Tari Tortor & Ulos</h6>
+<p class="small text-muted mb-0">Simbol kehormatan dan restu dalam ritme suku adat Batak.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 14. Table (Komponen 12) & Testimoni -->
+<section id="testimoni" class="bg-white py-5 shadow-sm">
+<div class="container">
+<div class="text-center mb-5">
+<h2 class="fw-bold text-sumut">Apa Kata Wisatawan?</h2>
+<p class="text-muted">Ulasan jujur dari mereka yang telah merasakan keindahan Sumatra Utara</p>
+</div>
+            
+<div class="table-responsive shadow-sm rounded">
+<table class="table table-hover align-middle mb-0">
+<thead class="bg-sumut text-white text-nowrap">
+<tr>
+<th scope="col" class="py-3 px-4">Nama Wisatawan</th>
+<th scope="col" class="py-3">Asal Negara/Kota</th>
+<th scope="col" class="py-3">Destinasi Dikunjungi</th>
+<th scope="col" class="py-3">Ulasan Pengalaman</th>
+<th scope="col" class="py-3 text-center">Rating</th>
+</tr>
+</thead>
+<tbody class="table-group-divider fw-medium text-secondary">
+<tr>
+<td class="px-4 fw-bold text-dark"><i class="bi bi-person-circle text-primary me-2"></i>Andika Wijaya</td>
+<td>Jakarta</td>
+<td>Pulau Samosir</td>
+<td>"Pelayanan pemandu lokal ramah, pemandangan pagi hari dari bukit Holbung tidak ada duanya!"</td>
+<td class="text-warning text-center"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></td>
+</tr>
+<tr>
+<td class="px-4 fw-bold text-dark"><i class="bi bi-person-circle text-primary me-2"></i>Sarah Connor</td>
+<td>Australia</td>
+<td>Bukit Lawang</td>
+<td>"Amazing jungle trek! We met a mother orangutan and her baby. Well organized trip."</td>
+<td class="text-warning text-center"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<!-- Form Pemesanan Kontrol Input (Komponen 13 - 19) -->
+<section id="pesan" class="bg-sumut py-5 text-white shadow">
+<div class="container">
+<div class="row justify-content-center">
+<div class="col-lg-8 card bg-white text-dark border-0 p-4 p-md-5 shadow-lg rounded-4">
+<div class="text-center mb-4">
+
+<!-- 15. Spinner (Komponen 13) -->
+<div class="spinner-border text-warning mb-2" role="status"></div>
+<h3 class="fw-bold text-sumut">Formulir Booking Perjalanan</h3>
+<p class="text-muted small">Rencanakan momen liburan impian Anda dengan mengisi formulir di bawah ini</p>
+</div>
+
+<form class="row g-3">
+<!-- 16. Input Group & Form Control (Komponen 14 & 15) -->
+<div class="col-md-6">
+<label class="form-label fw-bold">Nama Lengkap Sesuai KTP</label>
+<div class="input-group">
+<span class="input-group-text bg-light"><i class="bi bi-person-vcard"></i></span>
+<input type="text" class="form-control" placeholder="Contoh: Budi Santoso" required>
+</div>
+</div>
+                        
+<div class="col-md-6">
+<label class="form-label fw-bold">Nomor WhatsApp Aktif</label>
+<div class="input-group">
+<span class="input-group-text bg-light">+62</span>
+<input type="tel" class="form-control" placeholder="812345678" required>
+</div>
+</div>
+
+<!-- 17. Form Select (Komponen 16) -->
+<div class="col-md-6">
+<label class="form-label fw-bold">Pilihan Paket Wisata</label>
+<select class="form-select" id="selectPaket" required>
+<option value="" selected disabled>Pilih paket tour...</option>
+<option>Paket 3D2N Eksotika Toba Samosir</option>
+<option>Paket 2D1N Adventure Bukit Lawang</option>
+<option>Kustomisasi Trip Mandiri</option>
+</select>
+</div>
+
+<!-- 18. Form File / Upload (Komponen 17) -->
+<div class="col-md-6">
+<label class="form-label fw-bold">Unggah Scan KTP/Identitas (JPG/PDF)</label>
+<input type="file" class="form-control" required>
+</div>
+
+<!-- 19. Form Check/Radio & Switch (Komponen 18 & 19) -->
+<div class="col-12 mt-3">
+<label class="form-label d-block fw-bold">Metode Akomodasi Tambahan</label>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" name="akomodasiRadio" id="radioHotel" checked>
+<label class="form-check-label" for="radioHotel">Tanpa Penjemputan Bandara</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" name="akomodasiRadio" id="radioBandara">
+<label class="form-check-label" for="radioBandara">Termasuk Jemput Kualanamu (KNO)</label>
+</div>
+</div>
+
+<div class="col-12">
+<div class="form-check form-switch mt-2">
+<input class="form-check-input" type="checkbox" id="checkAturan" required>
+<label class="form-check-label small text-muted" for="checkAturan">Saya menyetujui syarat & ketentuan pembatalan perjalanan wisata.</label>
+</div>
+</div>
+
+<!-- 20. Button (Komponen 20) -->
+<div class="col-12 d-grid mt-4">
+<button class="btn btn-sumut btn-lg fw-bold shadow-sm py-3" type="button" data-bs-toggle="modal" data-bs-target="#checkoutModal">Proses Booking Sekarang</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 21. Modal (Komponen 21) -->
+<div class="modal fade" id="checkoutModal" tabindex="-1" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header bg-sumut text-white">
+<h5 class="modal-title fw-bold"><i class="bi bi-wallet2 text-warning me-2"></i>Konfirmasi Pemesanan</h5>
+<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body text-center py-4">
+<i class="bi bi-check-circle text-success display-3 mb-3"></i>
+<h5>Langkah Terakhir Pemesanan</h5>
+<p class="text-muted small">Invoice rincian pembayaran bertahap (DP) akan dikirimkan otomatis oleh sistem kami ke nomor WhatsApp Anda dalam kurun waktu 5 menit.</p>
+</div>
+<div class="modal-footer bg-light">
+<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kembali</button>
+                    
+<!-- 22. Toast Trigger (Komponen 22) -->
+<button type="button" class="btn btn-sumut fw-bold" id="btnKonfirmasi" data-bs-dismiss="modal">Konfirmasi & Amankan Slot</button>
+</div>
+</div>
+</div>
+</div>
+
+<!-- 23. Toast (Komponen 23) -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+<div id="bookingToast" class="toast align-items-center text-white bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+<div class="d-flex">
+<div class="toast-body fw-bold">
+<i class="bi bi-send-check-fill me-2"></i> Sukses! Data booking dikirim. Cek aplikasi WhatsApp Anda.
+</div>
+<button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-toast="dismiss"></button>
+</div>
+</div>
+</div>
+
+<!-- 24. Footer (Komponen Terakhir) -->
+<footer class="bg-dark text-white pt-5 pb-3">
+<div class="container">
+<div class="row g-4">
+<div class="col-md-6">
+<h5 class="fw-bold text-warning mb-3">Dinas Pariwisata Sumatra Utara</h5>
+<p class="small text-white-50"><i class="bi bi-building-fill me-2"></i>Jl. Jenderal Ahmad Yani No.10, Kesawan, Kec. Medan Barat, Kota Medan, Sumatera Utara 20111</p>
+<p class="small text-white-50"><i class="bi bi-envelope-at-fill me-2"></i>info@wisatasumut.go.id</p>
+</div>
+<div class="col-md-6 text-md-end">
+<h5 class="fw-bold text-white mb-3">Pesona Indonesia Digital</h5>
+<p class="small text-white-50">Website responsif interaktif pemenuhan kriteria UI/UX & Bootstrap 5 modern.</p>
+</div>
+</div>
+<hr class="bg-white-50 my-4">
+<div class="text-center small text-white-50">
+&copy; 2026 Pesona Wisata Sumatra Utara. All Rights Reserved.
+</div>
+</div>
+</footer>
+
+<!-- Bootstrap Bundle JS & Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Inisialisasi Fitur Tooltip Bootstrap
+const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+
+// Trigger Simulasi Kirim Data Menampilkan Pesan Toast
+const btnKonfirmasi = document.getElementById('btnKonfirmasi');
+const bookingToast = document.getElementById('bookingToast');
+if (btnKonfirmasi) {
+btnKonfirmasi.addEventListener('click', () => {
+const toastInstance = bootstrap.Toast.getOrCreateInstance(bookingToast);
+toastInstance.show();
+});
+}
+</script>
+</body>
+</html>
